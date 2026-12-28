@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Juun x Carmen AU</title>
+<style>
+*{box-sizing:border-box;font-family:Arial}
+body{margin:0;background:#111;display:flex;justify-content:center;padding:20px}
+.phone{width:360px;height:720px;border:10px solid #000;border-radius:45px;overflow:hidden;position:relative;background:linear-gradient(160deg,#ffb6d9,#8ec5ff)}
+.screen{position:absolute;inset:0;padding:35px 20px;color:#fff}
+.time{font-size:64px;font-weight:bold;text-align:center}
+.date{text-align:center}
+.apps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:70px;text-align:center;font-size:12px}
+.icon{width:60px;height:60px;margin:auto;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:30px;background:#fff;cursor:pointer}
+.page{display:none;position:absolute;inset:0;background:#fff;padding:45px 18px;overflow:auto}
+.page.open{display:block}
+.back{border:0;background:#eee;padding:8px 14px;border-radius:20px}
+.chat{max-width:75%;padding:10px;border-radius:18px;margin:10px 0;background:#eee}
+.me{margin-left:auto;background:#25d366;color:#fff}
+.post{border:1px solid #ddd;border-radius:15px;padding:12px;margin:15px 0}
+</style></head><body>
+<div class="phone">
+<div class="screen"><div class="date">Senin, 17 Juli</div><div class="time" id="jam">12:27</div>
+<div class="apps">
+<div onclick="buka('ig')"><div class="icon">📸</div>Instagram</div>
+<div onclick="buka('wa')"><div class="icon">💬</div>WhatsApp</div>
+<div onclick="buka('sp')"><div class="icon">🎵</div>Spotify</div>
+</div></div>
+<div class="page" id="ig"><button class="back" onclick="tutup()">← Kembali</button><h2>Instagram</h2>
+<div class="post"><b>juun.osis</b><br><br>🏫✨<br><br>Rapat OSIS selesai. Besok atribut lengkap.</div>
+<div class="post"><b>carmen.daily</b><br><br>📚☕<br><br>nilai 85 aja udah syukur 😭</div></div>
+<div class="page" id="wa"><button class="back" onclick="tutup()">← Kembali</button><h2>Juun (Ketua OSIS)</h2>
+<div class="chat">Carmen, besok kamu telat lagi?</div><div class="chat me">engga kak, janji 😭</div>
+<div class="chat">Kemarin juga bilang gitu.</div><div class="chat me">kak juun ngapain merhatiin aku terus</div>
+<div class="chat">Besok aku tunggu di gerbang. Jangan telat.</div><div class="chat me">HAH??</div></div>
+<div class="page" id="sp"><button class="back" onclick="tutup()">← Kembali</button><h2>Spotify</h2>
+<p><b>Playlist Carmen:</b> buat mikirin ketua OSIS</p><p>🎧 Style - Taylor Swift</p><p>💗 Love Story - Taylor Swift</p><p>🌙 About You - The 1975</p></div>
+</div>
+<script>
+function buka(id){document.getElementById(id).classList.add('open')}
+function tutup(){document.querySelectorAll('.page').forEach(p=>p.classList.remove('open'))}
+setInterval(()=>{let d=new Date();jam.textContent=String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0')},1000)
+</script></body></html>
