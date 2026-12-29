@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Juun x Carmen</title>
+<style>
+*{box-sizing:border-box;font-family:Arial}
+body{margin:0;background:#000;display:flex;justify-content:center}
+.phone{width:min(430px,100vw);height:100dvh;overflow:hidden;position:relative;background:linear-gradient(#0004,#0004),url('https://kpopvisage.blob.core.windows.net/idols/hearts2hearts-juun-fan-upload-99207ec5.webp') left center/50% 100% no-repeat,url('https://media.moai.page/prod/feed/images/109u-af1f26de-2dd2-405e-acf8-a49b9af13c9c_m.webp') right center/50% 100% no-repeat}
+.status{display:flex;justify-content:space-between;padding:10px 22px;color:#fff;font-weight:bold;font-size:14px}
+.date{text-align:center;color:#fff;margin-top:22px;text-shadow:0 1px 5px #000}
+.time{text-align:center;color:#fff;font-size:64px;font-weight:bold;line-height:1;text-shadow:0 2px 10px #000}
+.apps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px 8px;padding:24px 18px;text-align:center;color:#fff;font-size:11px;text-shadow:0 1px 4px #000}
+.icon{width:58px;height:58px;margin:0 auto 3px;border-radius:15px;display:flex;align-items:center;justify-content:center;font-size:28px;cursor:pointer}
+.dock{position:absolute;left:12px;right:12px;bottom:14px;background:#ffffff66;border-radius:26px;display:grid;grid-template-columns:repeat(4,1fr);padding:10px;text-align:center}
+.page{display:none;position:absolute;inset:0;background:#f6f6f6;padding:42px 15px 18px;overflow:auto;z-index:5}
+.page.open{display:block}.back{border:0;background:#e5e5ea;padding:7px 13px;border-radius:18px}
+.chatbox{height:65dvh;overflow:auto}.chat{max-width:75%;width:fit-content;padding:9px 13px;border-radius:19px;margin:7px 0;background:#fff}
+.me{margin-left:auto;background:#34c759;color:#fff}
+.inputbar{display:flex;gap:8px}.inputbar input{flex:1;padding:12px;border:1px solid #ddd;border-radius:22px}
+.inputbar button{background:#34c759;color:#fff;border:0;border-radius:50%;width:44px}
+.post{background:#fff;border-radius:16px;padding:12px;margin:13px 0}
+.post img,.galeri img{width:100%;border-radius:13px;margin:8px 0}
+.galeri{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.row{background:#fff;padding:14px;border-radius:14px;margin:10px 0}
+.kamera{width:100%;height:60dvh;object-fit:cover;border-radius:18px}
+.tombol{background:#ff2d55;color:#fff;border:0;padding:12px 18px;border-radius:25px;margin:5px}
+#hati{font-size:85px;text-align:center;cursor:pointer}
+</style></head><body>
+<div class="phone">
+<div class="status"><span id="jk">07:14</span><span>📶 🛜 🔋</span></div>
+<div class="date">Senin, 17 Juli</div><div class="time" id="jam">07:14</div>
+<div class="apps">
+<div onclick="buka('ig')"><div class="icon" style="background:linear-gradient(45deg,#f9ce34,#ee2a7b,#6228d7)">📸</div>Instagram</div>
+<div onclick="buka('wa')"><div class="icon" style="background:#25d366">💬</div>WhatsApp</div>
+<div onclick="buka('sp')"><div class="icon" style="background:#111">🎵</div>Spotify</div>
+<div onclick="buka('foto')"><div class="icon" style="background:#fff">🌸</div>Foto</div>
+<div onclick="buka('kam')"><div class="icon" style="background:#ddd">📷</div>Kamera</div>
+<div onclick="buka('game')"><div class="icon" style="background:#7d4aff">🎮</div>Game</div>
+<div onclick="umum('Notes','Jangan lupa PR, atribut, JANGAN TELAT ditunggu Juun 😭')"><div class="icon" style="background:#fff3a0">📝</div>Notes</div>
+<div onclick="umum('Jam','Alarm 05.30, 05.35, 05.40 serius bangun')"><div class="icon" style="background:#000">🕐</div>Jam</div>
+<div onclick="umum('Cuaca','☀️ 31 derajat, cerah')"><div class="icon" style="background:#4a90e2">☀️</div>Cuaca</div>
+<div onclick="umum('Maps','Rumah Carmen ke sekolah 12 menit, Juun di gerbang')"><div class="icon" style="background:#c8ffd8">🗺️</div>Maps</div>
+<div onclick="umum('Pengaturan','Wallpaper Juun x Carmen 💗')"><div class="icon" style="background:#ccc">⚙️</div>Pengaturan</div>
+<div onclick="umum('App Store','Tidak ada update')"><div class="icon" style="background:#0a84ff">🛍️</div>App Store</div>
+</div>
+<div class="dock">
+<div class="icon" style="background:#34c759" onclick="umum('Telepon','Panggilan terakhir Juun, 12 menit')">📞</div>
+<div class="icon" style="background:#fff" onclick="umum('Safari','Pencarian: ketua OSIS perhatian artinya apa')">🧭</div>
+<div class="icon" style="background:#34c759" onclick="buka('wa')">💬</div>
+<div class="icon" style="background:#fc3c44" onclick="buka('sp')">🎵</div>
+</div>
+<div class="page" id="ig"><button class="back" onclick="tutup()">‹ Kembali</button><h2>Instagram</h2>
+<div class="post"><b>juun.osis</b><img src="https://kpopvisage.blob.core.windows.net/idols/hearts2hearts-juun-fan-upload-99207ec5.webp"><span onclick="this.textContent='❤️'">🤍</span> rapat OSIS selesai.</div>
+<div class="post"><b>carmen.daily</b><img src="https://media.moai.page/prod/feed/images/109u-af1f26de-2dd2-405e-acf8-a49b9af13c9c_m.webp"><span onclick="this.textContent='❤️'">🤍</span> nilai 85 aja udah syukur 😭</div></div>
+<div class="page" id="wa"><button class="back" onclick="tutup()">‹ Kembali</button><h2>
